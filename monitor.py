@@ -310,9 +310,14 @@ def main():
         for r in open_ads[:15]:
             send_whatsapp(fmt_message(r))
         return
-    for r in new:
-        send_whatsapp(fmt_message(r))
-    print(f"{len(new)} new ads.")
+        open_count = sum(is_open(r) for r in records.values())
+    if new:
+        for r in new:
+            send_whatsapp(fmt_message(r))
+        send_whatsapp(f"📊 {len(new)} new ad(s) found. {open_count} vacancies open in total.")
+    else:
+        send_whatsapp(f"✅ No new updates. The same {open_count} vacancies are still open.")
+    print(f"{len(new)} new ads, {open_count} open.")
 
 
 if __name__ == "__main__":
