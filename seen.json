@@ -268,5 +268,53 @@
    "recruitment-tnw@tudelft.nl"
   ],
   "salary": "€3204—€4051"
+ },
+ "https://careers.tudelft.nl/job/Delft-PhD-Position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/": {
+  "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Data-Driven-Distribution-Systems-Planning-with-District-Heating-2628-CD/1377696157/",
+  "title": "PhD Position Data-Driven Distribution Systems Planning with District Heating",
+  "pis": [
+   "Jager"
+  ],
+  "deadline": "",
+  "match": [
+   "sensor"
+  ],
+  "first_seen": "2026-12-07",
+  "pis_full": [
+   "Pedro",
+   "Peter Palensky",
+   "Ivo Potof"
+  ],
+  "summary": "Delft PhD Position Data-Driven Distribution Systems Planning with District Heating, 2628",
+  "requirements": [
+   "The project will offer opportunities to collaborate with industrial partners but also with academics from other disciplines, as required (mathematics, operations research).",
+   "Completed an MSc degree in a highly technical related discipline (computer science, electrical engineering, etc.) and ou were at the top of your class.",
+   "Excellent oral and written communication skills in English proven by a minimum score of 100 in TOEFL or IELTS of 7.0 per sub-skill (writing, reading, listening, speaking).",
+   "Desirables: Experience with optimization methods and scheduling problems as well as optimization packages such as Pyomo."
+  ],
+  "contact": [],
+  "salary": "€3204 - €4051"
+ },
+ "https://careers.tudelft.nl/job/Delft-PhD-Position-Human-Machine-Coordination-in-Intelligent-Buildings-2628-CD/1379468957/": {
+  "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Human-Machine-Coordination-in-Intelligent-Buildings-2628-CD/1379468957/",
+  "title": "PhD Position Human-Machine Coordination in Intelligent Buildings",
+  "pis": [
+   "Bera"
+  ],
+  "deadline": "2027-01-15",
+  "match": [],
+  "first_seen": "2026-12-07",
+  "pis_full": [],
+  "summary": "Buildings are becoming increasingly intelligent through advances in sensing, automated control, digital twins, and artificial intelligence. Yet buildings continue to underperform against energy targets, and occupants frequently report dissatisfaction with indoor environmental conditions. Rather than viewing this solely as a problem of technological optimization, this PhD project investigates it as a problem of coordination between humans and",
+  "requirements": [
+   "Job requirements You should have: A master's degree in civil engineering, architecture and the built environment, systems engineering, decision science and computational social science or a related field.",
+   "Experience with programming, computational modeling, simulation, or software prototyping, or the willingness to acquire these skills.",
+   "Experience with multi-agent systems, decision science, game theory, digital twins, blockchain, and/or decentralized governance is an advantage.",
+   "Research statement* (maximum one page), which clearly states the following information at the top of the page: Master's degree, discipline, and university."
+  ],
+  "contact": [
+   "d.m.hall@tudelft.nl"
+  ],
+  "salary": "€3204 - €4051"
  }
 }
