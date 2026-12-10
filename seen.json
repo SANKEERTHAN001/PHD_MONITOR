@@ -316,5 +316,57 @@
    "d.m.hall@tudelft.nl"
   ],
   "salary": "€3204 - €4051"
+ },
+ "https://careers.tudelft.nl/job/Delft-PhD-Position-Algorithmic-Control-for-Adaptive-Power-Grids-2628-CD/1379439857/": {
+  "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Algorithmic-Control-for-Adaptive-Power-Grids-2628-CD/1379439857/",
+  "title": "PhD Position Algorithmic Control for Adaptive Power Grids",
+  "pis": [
+   "Bera",
+   "Jager"
+  ],
+  "deadline": "",
+  "match": [
+   "sensor",
+   "responsive"
+  ],
+  "first_seen": "2026-12-10",
+  "pis_full": [
+   "Peter Palensky",
+   "Mattia Bianchi"
+  ],
+  "summary": "Renewable generation, energy storage and flexible demand are changing how power grids operate. Coordinating these resources requires adapting continuously to changing conditions while respecting physical limits. A promising solution is to embed iterative optimization methods in the loop, using live measurements to adjust operating points in real time; as it is done in methods such as online feedback optimization or suboptimal MPC. This enables",
+  "requirements": [
+   "Teaching activities are part of your PhD trajectory and may include, for example: supervising workgroups or lab sessions, assisting in courses, or mentoring BSc and MSc students.",
+   "While teaching will not be your main responsibility, it offers valuable experience that supports your development and prepares you for future academic or professional roles.",
+   "Job requirements MSc degree (completed or close to completion) in Systems and Control, or Electrical/Mechanical Engineering, or Applied Mathematics, or related field.",
+   "Academic transcripts for your BSc and MSc degrees, in English, including your current transcript if your MSc is still in progress."
+  ],
+  "contact": [
+   "c.p.jager@tudelft.nl",
+   "m.bianchi@tudelft.nl"
+  ],
+  "salary": "€3204 - €4051"
+ },
+ "https://careers.tudelft.nl/job/Delft-Postdoc-Cell-Engineering-for-Cultivated-Meat-2628-CD/1379654857/": {
+  "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Cell-Engineering-for-Cultivated-Meat-2628-CD/1379654857/",
+  "title": "Postdoc Cell Engineering for Cultivated Meat",
+  "pis": [],
+  "deadline": "2027-01-04",
+  "match": [],
+  "first_seen": "2026-12-10",
+  "pis_full": [
+   "Joshua Flack"
+  ],
+  "summary": "‘Cultivated meat’, the production of genuine meat products from in vitro culture of animal cells, is an emerging biotechnology within the field of cellular agriculture with the potential to revolutionise food production from both an environmental and ethical perspective. Unfortunately, higher eukaryotic cells in their unmodified state have severe limitations with respect to in vitro culture, presenting major challenges for the scalability and",
+  "requirements": [
+   "There will be ample opportunities to supervise PhD, MSc and BSc students in the group, and to become familiar with grant writing and funding acquisition.",
+   "Prior experience with gene editing and/or cell engineering (e.g.",
+   "Experience in relevant related techniques such as microscopy, transcriptomics or metabolomics (highly desirable).",
+   "To that end, we educate innovative students in broad Bachelor's and specialist Master's programmes with a strong research component."
+  ],
+  "contact": [
+   "J.E.Flack@tudelft.nl"
+  ],
+  "salary": "€3546 - €5538"
  }
 }
