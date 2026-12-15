@@ -388,5 +388,33 @@
    "recruitment-tnw@tudelft.nl"
   ],
   "salary": "€3706 - €5760"
+ },
+ "https://careers.tudelft.nl/job/Delft-PhD-Energy-Data-Modeling-for-City-Level-Policy-Making-Using-Digital-Twins-2628-CD/1380094357/": {
+  "url": "https://careers.tudelft.nl/job/Delft-PhD-Energy-Data-Modeling-for-City-Level-Policy-Making-Using-Digital-Twins-2628-CD/1380094357/",
+  "title": "PhD Energy Data Modeling for City-Level Policy Making Using Digital Twins",
+  "pis": [
+   "Jager"
+  ],
+  "deadline": "",
+  "match": [
+   "sensor"
+  ],
+  "first_seen": "2026-12-15",
+  "pis_full": [
+   "Milos Cvetkovic",
+   "Peter Palensky"
+  ],
+  "summary": "Municipal policy makers are making city decarbonization and sustainability policies using digital twins that rely on fragmented, partial and incomplete data. The data mostly comes from public sources, such as CBS (Central Bureau for Statistics) and through time consuming and costly data collection initiatives initiated by municipalities. However, this is insufficient to provide a high-resolution picture that the policy makers need. In 2026, a",
+  "requirements": [
+   "Job requirements We are looking for a candidate that preferably already has an MSc degree (or is close to completion) in Computer Science, Electricical Engineering, Mathematics, or a similar field.",
+   "The candidate should have excellent oral and written communication skills in English proven by a minimum score of 100 in TOEFL or IELTS of 7.0 per sub-skill (writing, reading, listening, speaking).",
+   "Academic transcripts for your BSc and MSc degrees, in English, including your current transcript if your MSc is still in progress.",
+   "An MSc thesis, thesis excerpt, research report or scientific paper that demonstrates your analytical and writing skills, if available."
+  ],
+  "contact": [
+   "c.p.jager@tudelft.nl",
+   "m.cvetkovic@tudelft.nl"
+  ],
+  "salary": "€3204 - €4051"
  }
 }
