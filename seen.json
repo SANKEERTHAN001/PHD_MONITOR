@@ -530,5 +530,30 @@
    "D.A.Vermaas@tudelft.nl"
   ],
   "salary": "€3059 - €3881"
+ },
+ "https://careers.tudelft.nl/job/Delft-Postdoc-Fabrication-of-Strain-Tunable-2D-Quantum-Devices-2628-CD/1380585557/": {
+  "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Fabrication-of-Strain-Tunable-2D-Quantum-Devices-2628-CD/1380585557/",
+  "title": "Postdoc Fabrication of Strain-Tunable 2D Quantum Devices",
+  "pis": [],
+  "deadline": "2027-01-17",
+  "match": [
+   "membrane",
+   "film"
+  ],
+  "first_seen": "2026-12-18",
+  "pis_full": [
+   "Sonia Conesa-Boj"
+  ],
+  "summary": "Are you a hands-on experimentalist who enjoys building devices from atomically thin materials? Join the Conesa-Boj group at the Kavli Institute of Nanoscience, TU Delft, and help turn twisted 2D semiconductors into tunable, on-chip sources of quantum light. The position is part of SINPHONI (On-chip Moiré Single-Photon Emitters for Quantum Communications), a European QuantERA project with nine academic and industrial partners from Spain, the",
+  "requirements": [
+   "Contribute to the supervision of PhD and MSc students in the group.",
+   "Hands-on experience with 2D van der Waals materials: mechanical exfoliation and/or CVD growth, and deterministic transfer and stamping (e.g.",
+   "Experience with cleanroom nanofabrication, such as optical or electron-beam lithography, thin-film deposition, etching and wire bonding;",
+   "experience designing and fabricating chips, membranes or MEMS-type devices is a strong plus."
+  ],
+  "contact": [
+   "s.conesaboj@tudelft.nl"
+  ],
+  "salary": "€3706 - €5760"
  }
 }
