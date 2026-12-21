@@ -555,5 +555,33 @@
    "s.conesaboj@tudelft.nl"
   ],
   "salary": "€3706 - €5760"
+ },
+ "https://www.academictransfer.com/en/jobs/366423/phd-position-energy-data-modeling-for-city-level-policy-making-using-digital-twins/": {
+  "url": "https://www.academictransfer.com/en/jobs/366423/phd-position-energy-data-modeling-for-city-level-policy-making-using-digital-twins/",
+  "title": "PhD Position Energy Data Modeling for City-Level Policy Making Using Digital Twins",
+  "pis": [
+   "Jager"
+  ],
+  "deadline": "",
+  "match": [
+   "sensor"
+  ],
+  "first_seen": "2026-12-21",
+  "pis_full": [
+   "Milos Cvetkovic",
+   "Peter Palensky"
+  ],
+  "summary": "The Delft University of Technology is hiring a doctoral candidate on the subject of \"Energy data analysis for city-level policy making using digital twins\". The PhD position is a part of the FEDERATE NWO project. Job description Municipal policy makers are making city decarbonization and sustainability policies using digital twins that rely on fragmented, partial and incomplete data. The data mostly comes from public sources, such as CBS",
+  "requirements": [
+   "Job requirements We are looking for a candidate that preferably already has an MSc degree (or is close to completion) in Computer Science, Electricical Engineering, Mathematics, or a similar field.",
+   "The candidate should have excellent oral and written communication skills in English proven by a minimum score of 100 in TOEFL or IELTS of 7.0 per sub-skill (writing, reading, listening, speaking).",
+   "Academic transcripts for your BSc and MSc degrees, in English, including your current transcript if your MSc is still in progress.",
+   "An MSc thesis, thesis excerpt, research report or scientific paper that demonstrates your analytical and writing skills, if available."
+  ],
+  "contact": [
+   "c.p.jager@tudelft.nl",
+   "m.cvetkovic@tudelft.nl"
+  ],
+  "salary": "€3204—€4051"
  }
 }
