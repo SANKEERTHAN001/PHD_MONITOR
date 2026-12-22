@@ -603,5 +603,31 @@
    "D.A.Vermaas@tudelft.nl"
   ],
   "salary": "€3059 - €3881"
+ },
+ "https://careers.tudelft.nl/job/Delft-Postdoc-High-Performance-Analog-and-Mixed-signal-Integrated-Circuits-2628-CD/1380825057/": {
+  "url": "https://careers.tudelft.nl/job/Delft-Postdoc-High-Performance-Analog-and-Mixed-signal-Integrated-Circuits-2628-CD/1380825057/",
+  "title": "Postdoc High-Performance Analog and Mixed-signal Integrated Circuits",
+  "pis": [
+   "Bera"
+  ],
+  "deadline": "2027-01-31",
+  "match": [
+   "sensor"
+  ],
+  "first_seen": "2026-12-22",
+  "pis_full": [
+   "Qinwen Fan"
+  ],
+  "summary": "The APIC lab of the Department of Microelectronics at TU Delft is looking for an outstanding postdoctoral researcher in analog and mixed-signal integrated circuit design. Our group develops precise, stable and trustworthy edge hardware for physical intelligence: the sensing and actuation interfaces that connect electronic systems to the real world. Our research spans sensor readout ICs, high-linearity current sensing, audio and imaging",
+  "requirements": [
+   "Supervision: Co-supervise PhD and MSc students on a day-to-day basis, guiding their designs, tape-outs and papers.",
+   "Silicon experience: Several successful tape-outs, including layout, and hands-on lab measurement of precision circuits.",
+   "Mentoring: Experience in (co-)supervising PhD or MSc students, or a clear motivation and aptitude to do so.",
+   "Nice to have (not required): Experience with edge computing hardware, e.g., in-sensor or near-sensor processing, mixed-signal or in-memory computing, or low-power hardware for on-chip inference."
+  ],
+  "contact": [
+   "qinwenfan@tudelft.nl"
+  ],
+  "salary": "€3706 - €5760"
  }
 }
